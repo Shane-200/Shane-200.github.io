@@ -102,6 +102,11 @@ html[data-theme="light"] .search{background:#fff}
 h2{letter-spacing:.01em}
 .group-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(103,232,249,.35),transparent)}
 @media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+
+/* Real site icons */
+.icon{position:relative;overflow:hidden;background:#fff;color:var(--icon)}
+.icon .fallback{position:absolute;inset:0;display:grid;place-items:center;font-weight:850}
+.icon img{position:relative;z-index:1;width:34px;height:34px;object-fit:contain;border-radius:8px;background:#fff}
 </style>
 </head>
 <body>
@@ -126,42 +131,42 @@ h2{letter-spacing:.01em}
 <div class="group-head"><h2 id="h-ai">AI 办公与开发</h2><span class="count">6 个工具</span></div>
 <div class="grid"><article class="card" data-category="ai" data-search="workbuddy 腾讯 ai 办公，文档表格定时任务 ai 办公与开发">
 <a class="card-main" href="https://www.workbuddy.cn/" target="_blank" rel="noopener" aria-label="WorkBuddy（在新窗口打开）">
-<span class="icon" style="--icon:#2563eb" aria-hidden="true">WB</span>
+<span class="icon" style="--icon:#2563eb" aria-hidden="true"><span class="fallback">WB</span><img src="https://www.workbuddy.cn/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>WorkBuddy</strong><span>腾讯 AI 办公，文档表格定时任务</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="WorkBuddy" aria-label="收藏 WorkBuddy" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="ai" data-search="workbuddy code 腾讯 ai 编程，原 codebuddy ai 办公与开发">
 <a class="card-main" href="https://www.codebuddy.cn/" target="_blank" rel="noopener" aria-label="WorkBuddy Code（在新窗口打开）">
-<span class="icon" style="--icon:#7c3aed" aria-hidden="true">WC</span>
+<span class="icon" style="--icon:#7c3aed" aria-hidden="true"><span class="fallback">WC</span><img src="https://www.codebuddy.cn/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>WorkBuddy Code</strong><span>腾讯 AI 编程，原 CodeBuddy</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="WorkBuddy Code" aria-label="收藏 WorkBuddy Code" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="ai" data-search="deepseek 推理、写代码、数据分析 ai 办公与开发">
 <a class="card-main" href="https://chat.deepseek.com/" target="_blank" rel="noopener" aria-label="DeepSeek（在新窗口打开）">
-<span class="icon" style="--icon:#0891b2" aria-hidden="true">DS</span>
+<span class="icon" style="--icon:#0891b2" aria-hidden="true"><span class="fallback">DS</span><img src="https://chat.deepseek.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>DeepSeek</strong><span>推理、写代码、数据分析</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="DeepSeek" aria-label="收藏 DeepSeek" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="ai" data-search="kimi 长文档阅读与深度研究 ai 办公与开发">
 <a class="card-main" href="https://www.kimi.com/" target="_blank" rel="noopener" aria-label="Kimi（在新窗口打开）">
-<span class="icon" style="--icon:#0f766e" aria-hidden="true">Ki</span>
+<span class="icon" style="--icon:#0f766e" aria-hidden="true"><span class="fallback">Ki</span><img src="https://www.kimi.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>Kimi</strong><span>长文档阅读与深度研究</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="Kimi" aria-label="收藏 Kimi" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="ai" data-search="千问 阿里 ai 助手，原通义千问 ai 办公与开发">
 <a class="card-main" href="https://www.qianwen.com/" target="_blank" rel="noopener" aria-label="千问（在新窗口打开）">
-<span class="icon" style="--icon:#b45309" aria-hidden="true">千</span>
+<span class="icon" style="--icon:#b45309" aria-hidden="true"><span class="fallback">千</span><img src="https://www.qianwen.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>千问</strong><span>阿里 AI 助手，原通义千问</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="千问" aria-label="收藏 千问" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="ai" data-search="豆包 日常问答、文案、生图 ai 办公与开发">
 <a class="card-main" href="https://www.doubao.com/" target="_blank" rel="noopener" aria-label="豆包（在新窗口打开）">
-<span class="icon" style="--icon:#be185d" aria-hidden="true">豆</span>
+<span class="icon" style="--icon:#be185d" aria-hidden="true"><span class="fallback">豆</span><img src="https://www.doubao.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>豆包</strong><span>日常问答、文案、生图</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
@@ -170,21 +175,21 @@ h2{letter-spacing:.01em}
 <div class="group-head"><h2 id="h-dev">开发</h2><span class="count">3 个工具</span></div>
 <div class="grid"><article class="card" data-category="dev" data-search="我的 github shane-200 的仓库主页 开发">
 <a class="card-main" href="https://github.com/Shane-200" target="_blank" rel="noopener" aria-label="我的 GitHub（在新窗口打开）">
-<span class="icon" style="--icon:#334155" aria-hidden="true">GH</span>
+<span class="icon" style="--icon:#334155" aria-hidden="true"><span class="fallback">GH</span><img src="https://github.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>我的 GitHub</strong><span>Shane-200 的仓库主页</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="我的 GitHub" aria-label="收藏 我的 GitHub" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="dev" data-search="hello world! 第一个仓库，仪式感 开发">
 <a class="card-main" href="https://github.com/Shane-200/hello-world" target="_blank" rel="noopener" aria-label="Hello World!（在新窗口打开）">
-<span class="icon" style="--icon:#15803d" aria-hidden="true">HW</span>
+<span class="icon" style="--icon:#15803d" aria-hidden="true"><span class="fallback">HW</span><img src="https://github.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>Hello World!</strong><span>第一个仓库，仪式感</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="Hello World!" aria-label="收藏 Hello World!" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="dev" data-search="vs code 编辑器官网下载 开发">
 <a class="card-main" href="https://code.visualstudio.com/" target="_blank" rel="noopener" aria-label="VS Code（在新窗口打开）">
-<span class="icon" style="--icon:#0369a1" aria-hidden="true">VS</span>
+<span class="icon" style="--icon:#0369a1" aria-hidden="true"><span class="fallback">VS</span><img src="https://code.visualstudio.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>VS Code</strong><span>编辑器官网下载</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
@@ -193,14 +198,14 @@ h2{letter-spacing:.01em}
 <div class="group-head"><h2 id="h-media">生图与视频</h2><span class="count">2 个工具</span></div>
 <div class="grid"><article class="card" data-category="media" data-search="即梦 字节生图、生视频 生图与视频">
 <a class="card-main" href="https://jimeng.jianying.com/" target="_blank" rel="noopener" aria-label="即梦（在新窗口打开）">
-<span class="icon" style="--icon:#c026d3" aria-hidden="true">即</span>
+<span class="icon" style="--icon:#c026d3" aria-hidden="true"><span class="fallback">即</span><img src="https://jimeng.jianying.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>即梦</strong><span>字节生图、生视频</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="即梦" aria-label="收藏 即梦" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="media" data-search="可灵 快手 ai 视频 生图与视频">
 <a class="card-main" href="https://kling.ai/" target="_blank" rel="noopener" aria-label="可灵（在新窗口打开）">
-<span class="icon" style="--icon:#ea580c" aria-hidden="true">可</span>
+<span class="icon" style="--icon:#ea580c" aria-hidden="true"><span class="fallback">可</span><img src="https://kling.ai/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>可灵</strong><span>快手 AI 视频</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
@@ -209,21 +214,21 @@ h2{letter-spacing:.01em}
 <div class="group-head"><h2 id="h-cloud">云与办公</h2><span class="count">3 个工具</span></div>
 <div class="grid"><article class="card" data-category="cloud" data-search="腾讯云 服务器与云产品控制台 云与办公">
 <a class="card-main" href="https://cloud.tencent.com/" target="_blank" rel="noopener" aria-label="腾讯云（在新窗口打开）">
-<span class="icon" style="--icon:#0284c7" aria-hidden="true">腾</span>
+<span class="icon" style="--icon:#0284c7" aria-hidden="true"><span class="fallback">腾</span><img src="https://cloud.tencent.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>腾讯云</strong><span>服务器与云产品控制台</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="腾讯云" aria-label="收藏 腾讯云" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="cloud" data-search="阿里云 服务器与云产品控制台 云与办公">
 <a class="card-main" href="https://www.aliyun.com/" target="_blank" rel="noopener" aria-label="阿里云（在新窗口打开）">
-<span class="icon" style="--icon:#d97706" aria-hidden="true">阿</span>
+<span class="icon" style="--icon:#d97706" aria-hidden="true"><span class="fallback">阿</span><img src="https://www.aliyun.com/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>阿里云</strong><span>服务器与云产品控制台</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
 <button class="fav" type="button" data-fav="阿里云" aria-label="收藏 阿里云" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.7-4.2 4 1.1 5.6L12 16.4l-5.1 2.7L8 13.5l-4.2-4 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
 </article><article class="card" data-category="cloud" data-search="wps 文档、表格、演示 云与办公">
 <a class="card-main" href="https://www.wps.cn/" target="_blank" rel="noopener" aria-label="WPS（在新窗口打开）">
-<span class="icon" style="--icon:#dc2626" aria-hidden="true">W</span>
+<span class="icon" style="--icon:#dc2626" aria-hidden="true"><span class="fallback">W</span><img src="https://www.wps.cn/favicon.ico" alt="" loading="lazy" onerror="this.remove()"></span>
 <span class="card-text"><strong>WPS</strong><span>文档、表格、演示</span></span>
 <svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
