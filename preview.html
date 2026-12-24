@@ -250,9 +250,9 @@ document.querySelectorAll('[data-fav]').forEach(btn=>btn.addEventListener('click
 search.addEventListener('input',apply);
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==search){e.preventDefault();search.focus();}if(e.key==='Escape'&&document.activeElement===search){search.value='';apply();search.blur();}});
 const root=document.documentElement;
-const savedTheme=localStorage.getItem('shane-theme');
+const savedTheme=localStorage.getItem('shane-theme-v2');
 root.dataset.theme=savedTheme||'dark';
-document.getElementById('themeBtn').addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('shane-theme',root.dataset.theme);});
+document.getElementById('themeBtn').addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('shane-theme-v2',root.dataset.theme);});
 paintFavorites();apply();
 </script>
 </body></html>
