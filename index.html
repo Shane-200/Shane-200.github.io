@@ -5,22 +5,59 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shane 的网站</title>
 <style>
-body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#0f172a;color:#e2e8f0;display:grid;place-items:center;min-height:100vh}
-main{max-width:720px;padding:48px 24px;text-align:center}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+main{max-width:960px;margin:0 auto;padding:56px 20px 72px}
+.hero{text-align:center;margin-bottom:40px}
 h1{font-size:42px;margin:0 0 12px}
-p{color:#94a3b8;line-height:1.7}
-.card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:24px;margin-top:28px;text-align:left}
-a{color:#38bdf8}
+.hero p{color:#94a3b8;line-height:1.7;margin:0}
+h2{font-size:20px;margin:34px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+a.card{display:block;background:#1e293b;border:1px solid #334155;border-radius:14px;padding:18px;color:#e2e8f0;text-decoration:none;transition:border-color .15s,transform .15s}
+a.card:hover{border-color:#38bdf8;transform:translateY(-2px)}
+.card strong{display:block;font-size:17px;margin-bottom:6px}
+.card span{color:#94a3b8;font-size:14px;line-height:1.5}
+footer{text-align:center;color:#64748b;font-size:13px;margin-top:48px}
 </style>
 </head>
 <body>
 <main>
+<section class="hero">
 <h1>你好，我是 Shane</h1>
 <p>信息部日常：修电脑、搞网络、折腾 AI 工具。<br>这是用 GitHub Pages 建的第一个网站，后面慢慢往里加东西。</p>
-<div class="card">
-<strong>接下来可以放：</strong>
-<p>常用工具导航 · 工作指南 · 项目记录 · 羊毛情报入口</p>
+</section>
+
+<h2>AI 办公与开发</h2>
+<div class="grid">
+<a class="card" href="https://www.workbuddy.cn/" target="_blank" rel="noopener"><strong>WorkBuddy</strong><span>腾讯 AI 办公，文档表格定时任务</span></a>
+<a class="card" href="https://www.codebuddy.cn/" target="_blank" rel="noopener"><strong>WorkBuddy Code</strong><span>腾讯 AI 编程，原 CodeBuddy</span></a>
+<a class="card" href="https://chat.deepseek.com/" target="_blank" rel="noopener"><strong>DeepSeek</strong><span>推理、写代码、数据分析</span></a>
+<a class="card" href="https://www.kimi.com/" target="_blank" rel="noopener"><strong>Kimi</strong><span>长文档阅读与深度研究</span></a>
+<a class="card" href="https://www.qianwen.com/" target="_blank" rel="noopener"><strong>千问</strong><span>阿里 AI 助手，原通义千问</span></a>
+<a class="card" href="https://www.doubao.com/" target="_blank" rel="noopener"><strong>豆包</strong><span>日常问答、文案、生图</span></a>
 </div>
+
+<h2>开发</h2>
+<div class="grid">
+<a class="card" href="https://github.com/Shane-200" target="_blank" rel="noopener"><strong>我的 GitHub</strong><span>Shane-200 的仓库主页</span></a>
+<a class="card" href="https://github.com/Shane-200/hello-world" target="_blank" rel="noopener"><strong>Hello World!</strong><span>第一个仓库，仪式感</span></a>
+<a class="card" href="https://code.visualstudio.com/" target="_blank" rel="noopener"><strong>VS Code</strong><span>编辑器官网下载</span></a>
+</div>
+
+<h2>生图与视频</h2>
+<div class="grid">
+<a class="card" href="https://jimeng.jianying.com/" target="_blank" rel="noopener"><strong>即梦</strong><span>字节生图、生视频</span></a>
+<a class="card" href="https://kling.ai/" target="_blank" rel="noopener"><strong>可灵</strong><span>快手 AI 视频</span></a>
+</div>
+
+<h2>云与办公</h2>
+<div class="grid">
+<a class="card" href="https://cloud.tencent.com/" target="_blank" rel="noopener"><strong>腾讯云</strong><span>服务器与云产品控制台</span></a>
+<a class="card" href="https://www.aliyun.com/" target="_blank" rel="noopener"><strong>阿里云</strong><span>服务器与云产品控制台</span></a>
+<a class="card" href="https://www.wps.cn/" target="_blank" rel="noopener"><strong>WPS</strong><span>文档、表格、演示</span></a>
+</div>
+
+<footer>Shane · 用 GitHub Pages 搭建 · 工具链接均为官网入口</footer>
 </main>
 </body>
 </html>
