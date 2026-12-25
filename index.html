@@ -344,8 +344,8 @@ document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('clic
 #toTop{position:fixed;right:22px;bottom:26px;z-index:20;width:52px;height:52px;border-radius:50%;border:0;padding:0;cursor:pointer;background:conic-gradient(from -90deg,#22d3ee var(--p,0%),rgba(103,232,249,.18) 0);opacity:0;pointer-events:none;transform:translateY(10px) scale(.92);transition:opacity .3s,transform .3s;box-shadow:0 10px 30px rgba(34,211,238,.28),0 4px 14px rgba(0,0,0,.35)}
 #toTop.show{opacity:1;pointer-events:auto;transform:none}
 #toTop:hover{transform:translateY(-3px)}
-#toTop .inner{position:absolute;inset:3px;border-radius:50%;background:rgba(8,18,36,.88);backdrop-filter:blur(10px);display:grid;place-items:center;color:#a5f3fc;transition:background .25s,color .25s}
-html[data-theme="light"] #toTop .inner{background:rgba(255,255,255,.92);color:#0369a1}
+#toTop .inner{position:absolute;inset:3px;border-radius:50%;background:#081224;display:grid;place-items:center;color:#a5f3fc;transition:background .25s,color .25s}
+html[data-theme="light"] #toTop .inner{background:#ffffff;color:#0369a1}
 #toTop:hover .inner{background:linear-gradient(135deg,#22d3ee,#818cf8);color:#03222b}
 #toTop svg{width:20px;height:20px}
 @media(max-width:620px){#toTop{right:16px;bottom:20px;width:48px;height:48px}}
@@ -353,6 +353,6 @@ html[data-theme="light"] #toTop .inner{background:rgba(255,255,255,.92);color:#0
 </style>
 <button id="toTop" type="button" aria-label="回到顶部" title="回到顶部"><span class="inner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></span></button>
 <script>
-(function(){var b=document.getElementById('toTop');function t(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;var p=max>0?Math.min(100,window.scrollY/max*100):0;b.style.setProperty('--p',p+'%');b.classList.toggle('show',window.scrollY>600);}window.addEventListener('scroll',t,{passive:true});window.addEventListener('resize',t);t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});})();
+(function(){var b=document.getElementById('toTop'),last=-1,ticking=false;function t(){ticking=false;var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;var p=max>0?Math.round(Math.min(100,window.scrollY/max*100)):0;if(p!==last){last=p;b.style.setProperty('--p',p+'%');}b.classList.toggle('show',window.scrollY>600);}function q(){if(!ticking){ticking=true;requestAnimationFrame(t);}}window.addEventListener('scroll',q,{passive:true});window.addEventListener('resize',q);t();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});})();
 </script>
 </body></html>
