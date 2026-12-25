@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shane-200.github.io/sitemap.xml
+Sitemap: https://shanezone.com/sitemap.xml
