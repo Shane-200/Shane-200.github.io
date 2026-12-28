@@ -1,0 +1,36 @@
+#explore{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 30px}
+#explore a,.tile,.tiles section{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:18px;text-decoration:none;padding:20px;min-width:0}
+#explore a,.tile{display:flex;flex-direction:column;gap:6px;transition:border-color .16s,background .16s}
+#explore a:hover,.tile:hover{border-color:var(--accent);background:var(--chip)}
+#explore svg{width:26px;height:26px;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none;margin-bottom:8px}
+#explore a:nth-child(2) svg,#explore a:nth-child(5) svg{stroke:#a78bfa}
+#explore span,.tile span{font-size:14px;line-height:1.65;color:var(--muted)}
+.hubnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.hubnav a{border:1px solid var(--border);border-radius:22px;padding:7px 13px;color:var(--muted);font-size:14px;text-decoration:none}
+.hubnav [aria-current],.hubnav a:hover{color:var(--accent-ink);background:var(--accent)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 32px}
+.tiles h2{font-size:20px;margin:0 0 15px}
+.tiles p{font-size:16px;margin:0 0 14px}
+.tile strong{font-size:18px}
+article{overflow-wrap:anywhere}
+article pre{color:#d8f5ff;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
+article pre code{color:inherit;background:transparent;padding:0}
+.lab select,.lab input[type=file],.lab input[type=range]{font:inherit;color:var(--text);background:var(--bg);padding:8px;border:1px solid var(--border);border-radius:8px;max-width:100%}
+.lab input[type=file],.lab input[type=range]{display:block;width:100%;margin-top:8px}
+.lab button{margin:4px 0}
+.lab canvas,.lab img{max-width:100%;height:auto;margin:16px auto;display:block;border-radius:10px}
+.lab canvas{width:280px;image-rendering:pixelated}
+.lab img{max-height:320px;object-fit:contain}
+.lab [hidden]{display:none!important}
+#save{font-weight:700}
+#handoff,#duel,#explore{scroll-margin-top:94px}
+@media(max-width:920px){#explore{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){
+ #explore{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #explore a{padding:14px}
+ #explore a:last-child{grid-column:1/-1}
+ .tiles{grid-template-columns:1fr}
+ .hubnav a{font-size:13px;padding:6px 10px}
+ .topnav a[href="../#invite"]{display:none}
+}
+@media(max-width:380px){.topnav a[href="../#tools"]{display:none}}
